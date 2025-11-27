@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Freiheit vs. Sicherheit – Schulprojekt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Freiheit vs. Sicherheit</h1>
+    <p class="subtitle">Soll Rauchen und Vaping in der Öffentlichkeit verboten werden?</p>
+    <p class="authors">Von Lias, Levin, Andy und David</p>
+  </header>
+
+  <nav>
+    <button data-view="start">Start</button>
+    <button data-view="learn">Lernen</button>
+    <button data-view="exercise">Üben</button>
+    <button data-view="quiz">Quiz</button>
+    <button data-view="judgement">Mein Urteil</button>
+  </nav>
+
+  <main>
+
+    <!-- START -->
+    <section id="view-start" class="view active">
+      <h2>Willkommen</h2>
+
+      <img src="vaping.jpeg" class="hero-image">
+
+      <p>In dieser Anwendung lernst du, wie man politische Streitfragen systematisch untersucht.</p>
+
+      <p class="quote">„Soll Rauchen und Vaping in der Öffentlichkeit verboten werden?“</p>
+
+      <p>Du beschäftigst dich mit:</p>
+      <ul>
+        <li>Freiheit und Sicherheit</li>
+        <li>Legalität, Legitimität, Effizienz, Effektivität</li>
+        <li>Pro- und Contra-Argumenten</li>
+        <li>einem politischen Quiz</li>
+        <li>deinem eigenen Urteil</li>
+      </ul>
+    </section>
+
+    <!-- LERNEN -->
+    <section id="view-learn" class="view">
+      <h2>Lernen</h2>
+
+      <h3>Urteilskriterien</h3>
+      <div id="learn-criteria" class="card-grid"></div>
+
+      <h3>Teilkompetenzen</h3>
+      <div id="learn-subskills" class="card-grid"></div>
+
+      <h3>Pro-Argumente</h3>
+      <div id="learn-pro" class="card-grid"></div>
+
+      <h3>Contra-Argumente</h3>
+      <div id="learn-contra" class="card-grid"></div>
+
+      <h3>Quiz zum Verständnis</h3>
+      <div id="learn-quiz-box"></div>
+      <p id="learn-quiz-feedback"></p>
+      <button id="learn-quiz-next-btn">Nächste Frage</button>
+    </section>
+
+    <!-- ÜBEN -->
+    <section id="view-exercise" class="view">
+      <h2>Üben: Aussagen den Kriterien zuordnen</h2>
+      <p>Wähle das passende Urteilskriterium aus.</p>
+
+      <div id="exercise-list"></div>
+      <button id="exercise-check-btn">Auswerten</button>
+      <p id="exercise-result"></p>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="view-quiz" class="view">
+      <h2>Quiz</h2>
+      <div id="quiz-box"></div>
+      <p id="quiz-progress"></p>
+      <p id="quiz-feedback"></p>
+      <button id="quiz-restart-btn" class="hidden">Nochmal starten</button>
+    </section>
+
+    <!-- MEIN URTEIL -->
+    <section id="view-judgement" class="view">
+      <h2>Mein Urteil</h2>
+
+      <p class="quote">„Soll Rauchen und Vaping in der Öffentlichkeit verboten werden?“</p>
+
+      <h3>Position</h3>
+      <select id="judgement-position">
+        <option value="ja">Ja, Verbieten</option>
+        <option value="nein">Nein, erlauben</option>
+        <option value="teils">Teils/Teils</option>
+      </select>
+
+      <h3>Begründung</h3>
+      <textarea id="judgement-text" rows="6"
+        placeholder="Nutze die Kriterien Freiheit, Sicherheit, Legalität, Legitimität, Effizienz, Effektivität…"></textarea>
+
+      <button id="judgement-show-btn">Urteil anzeigen</button>
+
+      <div id="judgement-summary" class="summary-box"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    Sozialkunde-Projekt – Lias, Levin, Andy, David
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
